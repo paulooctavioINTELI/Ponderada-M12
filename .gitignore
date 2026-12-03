@@ -1,0 +1,5 @@
+.runtime/
+results/academico/blocos/
+results/academico/individual/
+results/academico/versoes/
+__pycache__/

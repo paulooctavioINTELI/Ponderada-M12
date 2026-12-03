@@ -1,0 +1,2 @@
+n_treino,n_teste,unicos_teste,com_categoria_ausente,auc,brier,brier_base_populacional,acima_095,falsos_positivos,fdr_095,acerto_estimado_medio,acerto_empirico_medio
+325,1000,72,45,0.9006824712643678,0.0713527795773424,0.06684338438124976,15,5,0.3333333333333333,0.257429346090301,0.17774610273840477

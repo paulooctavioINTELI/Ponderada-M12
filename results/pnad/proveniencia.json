@@ -1,0 +1,33 @@
+{
+  "fontes": [
+    {
+      "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Trimestral/Microdados/2023/PNADC_042023_20250815.zip",
+      "sha256": "635f03508b616e57a3e96fba920442487937b142e09ab9a34ae369d519aecad0"
+    },
+    {
+      "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Trimestral/Microdados/Documentacao/Dicionario_e_input_20221031.zip",
+      "sha256": "691ce2acd94e805741c71ea699888ad628a5fb5cbf1037fdf9626eba6b99cadc"
+    }
+  ],
+  "fluxo": {
+    "arquivo": 473206,
+    "adultos": 360607,
+    "adultos_ocupados": 202311
+  },
+  "brancos": {
+    "VD4016": 4438
+  },
+  "campos": {
+    "idade": "V2009",
+    "anos_estudo": "VD3005",
+    "grupo_ocupacao": "VD4011",
+    "sexo": "V2007",
+    "cor_raca": "V2010",
+    "uf": "UF",
+    "posicao": "VD4009",
+    "atividade": "VD4010",
+    "horas": "V4039",
+    "faixa_renda": "VD4016"
+  },
+  "sha256_analitica": "3c533c2184c9dd81876acb2ae811f2200c91e1aabd26c2d744ea3a17e6ebda4a"
+}
